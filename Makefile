@@ -22,7 +22,7 @@ lint:
 	ruff check etas tests
 
 example:
-	python examples/01_download_california.py
+	python examples/00_offline_pipeline.py
 
 clean:
 	rm -rf build dist *.egg-info .pytest_cache
