@@ -1,0 +1,50 @@
+# Region-neutral example configuration for run_pipeline.py.
+#
+# Nothing here is tied to a particular country: change the bounds and the same
+# workflow runs for any catalogue worldwide. To run an existing local file
+# instead of downloading, use:  python run_pipeline.py --catalog my_catalog.csv
+#
+# completeness_magnitude: null  ->  m_c is estimated automatically from the data
+# (recommended). Replace null with a number to pin a known completeness instead.
+
+catalog:
+  source: usgs                 # 'usgs' or 'fdsn'
+  starttime: '2010-01-01'
+  endtime: '2020-01-01'
+  min_latitude: -90.0
+  max_latitude: 90.0
+  min_longitude: -180.0
+  max_longitude: 180.0
+  min_magnitude: 3.0
+  max_magnitude: null
+  completeness_magnitude: null   # null = estimate automatically
+  delta_m: 0.1
+  fdsn_base_url: http://eida.ethz.ch/fdsnws/event/1/query
+
+calibration:
+  max_iterations: 100
+  tolerance: 1.0e-05
+  n_restarts: 5
+  m_ref: null                  # null -> use m_c
+  kde_bandwidth_km: null        # null -> cross-validate
+  kde_cv_bandwidths_km: [2.0, 5.0, 10.0, 20.0, 40.0]
+  estimate_b_value: true
+  b_value_method: tinti
+  seed: 42
+  max_time_days: 500.0      # trigger-pair cutoffs; keep large catalogues tractable
+  max_distance_km: 120.0    # null = use all causal pairs (slower)
+
+simulation:
+  duration_days: 365.0
+  seed: 0
+  max_generations: 100
+  m_max: null
+
+output:
+  output_dir: etas_outputs/default   # used only when no --catalog is given
+  cache_dir: data/cache
+  save_formats: [csv, parquet]
+  figure_formats: [png]
+  dpi: 150
+
+log_level: INFO

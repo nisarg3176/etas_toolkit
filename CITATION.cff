@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "ETAS Toolkit: a research-grade Python toolkit for ETAS earthquake forecasting"
+message: "If you use this software, please cite it and the foundational ETAS literature."
+type: software
+version: 0.1.0
+date-released: 2026-01-01
+license: MIT
+authors:
+  - name: "ETAS Toolkit Contributors"
+references:
+  - type: article
+    authors:
+      - family-names: Ogata
+        given-names: Yosihiko
+    title: "Statistical models for earthquake occurrences and residual analysis for point processes"
+    year: 1988
+    journal: "Journal of the American Statistical Association"
+  - type: article
+    authors:
+      - family-names: Veen
+        given-names: Alejandro
+      - family-names: Schoenberg
+        given-names: "Frederic Paik"
+    title: "Estimation of space-time branching process models in seismology using an EM-type algorithm"
+    year: 2008
+    journal: "Journal of the American Statistical Association"
+  - type: article
+    authors:
+      - family-names: Zhuang
+        given-names: Jiancang
+      - family-names: Ogata
+        given-names: Yosihiko
+      - family-names: Vere-Jones
+        given-names: David
+    title: "Stochastic declustering of space-time earthquake occurrences"
+    year: 2002
+    journal: "Journal of the American Statistical Association"
