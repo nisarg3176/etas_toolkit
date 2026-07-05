@@ -8,7 +8,7 @@ reconstructing the probabilistic triggering graph, simulating synthetic
 catalogues, validating the fitted model, and producing figures and summary
 files.
 
-This is a Python port of the project lead's MATLAB `ETASanisotropic` toolkit,
+This is a Python port of the project MATLAB toolkit,
 which remains the scientific reference. The port exists because the downstream
 machine-learning work (a neural correction on top of an ETAS baseline) runs in
 Python, and keeping the calibration in MATLAB would mean maintaining a
